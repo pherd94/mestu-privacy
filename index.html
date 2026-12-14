@@ -32,15 +32,16 @@
 </head>
 <body>
 <h1>메스투(Mestu) 개인정보 처리방침</h1>
-<p class="effective">시행일: 2026-12-06</p>
+<p class="effective">시행일: 2026-12-21 (이전 방침: 2026-12-06)</p>
 
 <p>메스투(이하 "앱")는 사용자의 개인정보를 소중하게 생각합니다.<br>
 이 문서는 앱이 어떤 정보를 다루는지 설명합니다.</p>
 
 <h2>요약</h2>
-<p>메스투는 서버와 회원가입이 없습니다. 사용자가 만든 과목, 목차, 떠올리며 쓴 필기, 표시한 기록은
+<p>메스투는 회원가입이 없습니다. 사용자가 만든 과목, 목차, 떠올리며 쓴 필기, 표시한 기록은
 <strong>사용자의 기기와 사용자 본인의 iCloud에만 저장되며, 개발자를 포함한 누구에게도 전송되지 않습니다.</strong></p>
-<p>앱에는 광고, 분석 도구, 추적 기능이 없으며 외부 라이브러리를 쓰지 않습니다.</p>
+<p>앱에는 광고와 추적 기능이 없으며 외부 라이브러리를 쓰지 않습니다.
+다만 앱을 고치려고, 누구인지 알 수 없는 <a href="#usage">사용 단계 기록</a>을 보냅니다. 설정에서 끌 수 있습니다.</p>
 
 <h2>앱이 다루는 정보</h2>
 <table>
@@ -60,6 +61,16 @@
   <li>이 데이터베이스는 사용자 본인의 iCloud 저장 공간에 있으며, 개발자는 그 내용을 볼 수 없습니다.</li>
   <li>iCloud 데이터의 보관과 보호는 <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>을 따릅니다.</li>
   <li>기기의 설정 앱에서 이 앱의 iCloud 사용을 끄면 기록은 그 기기에만 저장됩니다.</li>
+</ul>
+
+<h2 id="usage">사용 단계 기록</h2>
+<p>사람들이 어느 단계에서 앱 쓰기를 멈추는지 알고 앱을 고치려고, 어느 단계까지 써 봤는지(첫 실행 소개, 과목 만들기, 떠올리기, 결제 화면 열기 등)를
+단계마다 한 번, 앱을 설치할 때 만든 무작위 ID와 함께 보냅니다.</p>
+<ul>
+  <li>서버는 받은 날짜만 붙여 저장하고, 이름·과목·필기·기기 정보는 받지 않습니다. IP 주소는 짧은 시간에 요청이 너무 많이 오는 것을 막는 데만 쓰고 저장하지 않습니다.</li>
+  <li>이 무작위 ID는 iCloud나 친구 추천에 쓰는 ID와 이어지지 않습니다. 앱을 지웠다 다시 설치하면 새 ID가 만들어집니다.</li>
+  <li>기록은 Cloudflare, Inc.가 운영하는 서버(아시아·태평양 지역)에 저장됩니다.</li>
+  <li>앱의 설정 &gt; 어디까지 썼는지 보내기에서 끌 수 있으며, 끄면 더 보내지 않습니다. 끄더라도 앱은 똑같이 쓸 수 있습니다.</li>
 </ul>
 
 <h2>글자 인식</h2>
@@ -82,6 +93,7 @@
 
 <h2>제3자 제공 및 국외 이전</h2>
 <p>앱은 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않으며, 개발자가 개인정보를 국외로 이전하지 않습니다.
+누구인지 알 수 없는 사용 단계 기록만 위 내용대로 Cloudflare 서버에 저장됩니다.
 iCloud 동기화를 쓰는 경우의 데이터는 사용자 본인과 Apple 사이에서 Apple의 정책에 따라 처리됩니다.</p>
 
 <h2>정보의 보관과 삭제</h2>
@@ -110,7 +122,7 @@ iCloud 동기화를 쓰는 경우의 데이터는 사용자 본인과 Apple 사�
 <div class="footnote">
 <strong>English Summary</strong><br>
 Mestu has no server and no account system. Your courses, tables of contents, Apple Pencil writing, typed text and study marks are stored only on your device and in your own iCloud (Apple CloudKit private database), and are never sent to the developer or anyone else.
-The app contains no ads, analytics, tracking or third-party SDKs. Text recognition from photos runs on-device; photos are not uploaded or kept.
+The app contains no ads, tracking or third-party SDKs. To improve the app, it sends which steps you have reached (such as finishing the intro, making a course or a first recall) once per step, with a random ID created at install. The server adds only the date and keeps no name, study content or device information, and uses the IP address only for rate limiting without storing it; the ID is not linked to iCloud or referrals. Records are stored on Cloudflare servers. You can turn this off in Settings. Text recognition from photos runs on-device; photos are not uploaded or kept.
 Camera and photo library access are used only to read a table of contents you choose; saving to Photos is used only when you save a map image; notifications are scheduled on-device.
 You can delete your data in the app, by deleting the app, or in Settings &gt; iCloud &gt; Manage Storage.<br>
 Contact: <a href="mailto:taehyeonine@gmail.com">taehyeonine@gmail.com</a>

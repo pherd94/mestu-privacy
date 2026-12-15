@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mestu 隱私權政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: "PingFang TC", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+    line-height: 1.7; color: #24272B; background: #F3F4F0;
+  }
+  h1 { font-size: 1.6rem; border-bottom: 3px solid #D8262F; padding-bottom: .6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #DADBD5; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #ECEDE8; }
+  .langs { font-size: .9rem; color: #5E636B; margin-top: -.4rem; }
+  .effective { color: #5E636B; font-size: .95rem; }
+  .footnote { margin-top: 2.5rem; color: #5E636B; font-size: .9rem; border-top: 1px solid #DADBD5; padding-top: 1rem; }
+  a { color: #D8262F; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #ECEDE8; background: #16181B; }
+    th, td { border-color: #33373D; }
+    th { background: #282B30; }
+    .effective, .footnote, .langs { color: #A3A8B0; }
+    .footnote { border-color: #33373D; }
+    h1 { border-color: #E5484D; }
+    a { color: #E5484D; }
+  }
+</style>
+</head>
+<body>
+<h1>Mestu 隱私權政策</h1>
+<p class="langs"><a href="../" lang="ko">한국어</a> · <a href="../en/" lang="en">English</a> · <a href="../ja/" lang="ja">日本語</a> · 繁體中文</p>
+<p class="effective">生效日期：2026-12-21（前一版政策：2026-12-06）</p>
+
+<p>Mestu（以下稱「本 App」）重視使用者的個人資料。<br>
+本文件說明本 App 會處理哪些資訊。</p>
+
+<h2>摘要</h2>
+<p>Mestu 不需要註冊會員。使用者建立的科目、目錄、回想時寫下的筆記，以及標記的紀錄，
+<strong>只會儲存在使用者的裝置和使用者本人的 iCloud，不會傳送給包括開發者在內的任何人。</strong></p>
+<p>本 App 沒有廣告和追蹤功能，也不使用外部函式庫。
+不過，為了改善本 App，會傳送無法識別身分的<a href="#usage">使用進度紀錄</a>。可以在設定中關閉。</p>
+
+<h2>本 App 處理的資訊</h2>
+<table>
+  <tr><th>資訊</th><th>儲存位置</th><th>目的</th></tr>
+  <tr><td>科目名稱、考試日期、目錄項目</td><td>裝置內的資料庫、使用者的 iCloud</td><td>顯示科目和目錄</td></tr>
+  <tr><td>在回想、說明時寫的筆記（Apple Pencil）和輸入的文字</td><td>裝置內的資料庫、使用者的 iCloud</td><td>查看過去的紀錄、比較</td></tr>
+  <tr><td>各項目的標記（會·不太確定·不會）、今天的一句話、讀書紀錄</td><td>裝置內的資料庫、使用者的 iCloud</td><td>顯示地圖·路線圖和複習提示</td></tr>
+  <tr><td>放入第 2 步白紙複習的筆記·課本 PDF，以及在上面回想時寫下的筆記</td><td>裝置內的 App 資料夾（只存在這台裝置，不會納入 iCloud 同步和本 App 的備份檔，但可能包含在 iPad 本身的備份中）</td><td>白紙複習、與上次的筆記比較</td></tr>
+  <tr><td>備份檔</td><td>裝置內的 App 資料夾（最近 2 週）</td><td>用來還原紀錄的副本</td></tr>
+  <tr><td>小工具要顯示的摘要（今天要看的地方的數量等）</td><td>裝置內 App 與小工具共用的資料夾</td><td>顯示主畫面小工具</td></tr>
+  <tr><td>App 設定值（文字大小、開啟通知等）</td><td>裝置內的設定儲存區</td><td>維持 App 運作</td></tr>
+</table>
+
+<h2>iCloud 同步</h2>
+<p>若裝置已登入 iCloud，本 App 會使用 Apple 的 CloudKit <strong>私人資料庫</strong>，
+與使用者使用同一個 Apple 帳號的其他裝置同步紀錄。</p>
+<ul>
+  <li>這個資料庫位於使用者本人的 iCloud 儲存空間，開發者無法查看其內容。</li>
+  <li>iCloud 資料的保存與保護，依照 <a href="https://www.apple.com/tw/legal/privacy/">Apple 隱私權政策</a>。</li>
+  <li>若在裝置的「設定」App 中關閉本 App 的 iCloud 使用，紀錄就只會儲存在該裝置上。</li>
+</ul>
+
+<h2 id="usage">使用進度紀錄</h2>
+<p>為了知道大家在哪個步驟不再使用本 App，並藉此改善本 App，本 App 會傳送使用者用到了哪個步驟（首次開啟時的介紹、建立科目、回想、打開付款畫面等）。
+每個步驟傳送一次，並附上安裝 App 時產生的隨機 ID。</p>
+<ul>
+  <li>伺服器只會附上收到的日期再儲存，不會接收姓名、科目、筆記或裝置資訊。IP 位址只用於防止短時間內收到過多請求，不會儲存。</li>
+  <li>這個隨機 ID 不會與 iCloud 或邀請朋友功能所用的 ID 連結。刪除 App 後重新安裝，會產生新的 ID。</li>
+  <li>紀錄儲存在 Cloudflare, Inc. 營運的伺服器（亞太地區）。</li>
+  <li>可以在 App 的「設定」&gt;「傳送使用進度」中關閉，關閉後就不會再傳送。即使關閉，App 也能照常使用。</li>
+</ul>
+
+<h2>文字辨識</h2>
+<p>從目錄照片讀取文字的功能，使用 Apple 提供的裝置端技術在裝置內處理，照片不會傳送到外部。
+讀取文字後，照片不會儲存在 App 中。</p>
+
+<h2>權限使用目的</h2>
+<ul>
+  <li><strong>相機</strong> — 拍下課本或課程大綱的目錄，放入科目目錄時使用。</li>
+  <li><strong>照片圖庫</strong> — 只取用使用者選擇的目錄照片來讀取文字。不會讀取整個照片圖庫，也不會傳送到外部。</li>
+  <li><strong>加入照片圖庫</strong> — 只在使用者自行儲存記憶路線圖圖片時使用。</li>
+  <li><strong>通知</strong> — 用來提醒今天要複習的地方。通知在裝置內排程，不經過外部伺服器。</li>
+</ul>
+<p>權限會在第一次使用相關功能時請求，即使拒絕，其他功能仍可照常使用。
+已允許的權限，隨時可以在裝置的「設定」App 中撤回。</p>
+
+<h2>匯出與分享</h2>
+<p>匯出備份檔或分享路線圖圖片，只會在使用者親自點按時進行，傳送的目的地（「檔案」App、「訊息」等）也由使用者選擇。
+本 App 不會自行將檔案傳送到外部。</p>
+
+<h2>提供給第三人及國際傳輸</h2>
+<p>本 App 不會將個人資料提供給第三人。
+學習紀錄（科目、目錄、筆記、標記）不會傳送給開發者，因此不會委託他人處理，也不會傳輸到國外。</p>
+<p>只有上述的<a href="#usage">使用進度紀錄</a>委託 Cloudflare, Inc. 儲存。這些伺服器位於亞太地區，可能在大韓民國境外。</p>
+<ul>
+  <li>傳輸的資料：安裝 App 時產生的隨機 ID、用過的步驟名稱、伺服器收到的日期</li>
+  <li>接收者：Cloudflare, Inc.（亞太地區資料中心）</li>
+  <li>傳輸時間與方式：第一次使用各步驟時，透過網際網路傳送一次。</li>
+  <li>目的：用來了解大家在哪個步驟停下，以改善本 App。</li>
+  <li>保存期間：在 App 服務營運期間保存，服務結束時刪除。</li>
+  <li>拒絕方式：在 App 的「設定」&gt;「傳送使用進度」中關閉，就不會再傳送。即使關閉，App 也能照常使用。</li>
+</ul>
+<p>使用 iCloud 同步時，資料由使用者本人與 Apple 之間依 Apple 的政策處理。</p>
+
+<h2>資訊的保存與刪除</h2>
+<ul>
+  <li>可以在 App 內自行刪除科目、目錄項目、筆記和標記。使用 iCloud 時，同一帳號的其他裝置上也會一併刪除。</li>
+  <li>刪除 App 時，裝置上儲存的紀錄和備份檔會一併刪除。</li>
+  <li>留在 iCloud 的紀錄，可以在裝置的「設定」&gt;「[你的名稱]」&gt;「iCloud」&gt;「管理帳號儲存空間」中刪除本 App 的資料來清除。</li>
+</ul>
+
+<h2>兒童的個人資料</h2>
+<p>本 App 不會詢問年齡，也不會將包括兒童在內任何人的學習紀錄傳送給開發者。</p>
+
+<h2>使用者的權利</h2>
+<p>App 內的紀錄只存在裝置和使用者本人的 iCloud，因此可以直接在 App 中查詢、修改、刪除。
+開發者不保存使用者的學習紀錄，因此無法代為查閱或刪除。
+其他問題請聯絡下方的個人資料保護負責人，將盡速回覆。</p>
+
+<h2>個人資料保護負責人</h2>
+<p>姓名：구태현(TAEHYEON KOO)（個人開發者）· 電子郵件：<a href="mailto:taehyeonine@gmail.com">taehyeonine@gmail.com</a></p>
+<p>本中文譯文僅為方便閱讀而提供。如與<a href="../" lang="ko">韓文版</a>內容有出入，以韓文版為準。</p>
+
+<h2>政策變更</h2>
+<p>資訊處理方式若有變更，將於生效 7 日前，透過本頁面及 App 更新說明（App Store「新功能」）公告。</p>
+</body>
+</html>
